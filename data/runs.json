@@ -1,5 +1,27 @@
 [
   {
+    "runId": "48440031128",
+    "runNumber": "10",
+    "timestamp": "2026-12-10T01:39:44.914Z",
+    "package": "gdc-cas",
+    "releaseMode": "snapshot",
+    "trigger": "schedule",
+    "actor": "renovate-bot",
+    "status": "failure",
+    "version": "0.1.0-snapshot.060e290",
+    "tag": "-",
+    "commitSha": "060e290c3c691e59d5727fe16737ff5bd497333a",
+    "duration": "12m 3s",
+    "runUrl": "https://github.com/renovate-bot/GoogleCloudPlatform-_-google-distributed-cloud-node/actions/runs/48440031128",
+    "stages": {
+      "authorize": "success",
+      "notes": "skipped",
+      "staging": "failure",
+      "publish": "skipped",
+      "verifyNpm": "skipped"
+    }
+  },
+  {
     "runId": "48167683765",
     "runNumber": "9",
     "timestamp": "2026-12-09T03:16:18.729Z",
